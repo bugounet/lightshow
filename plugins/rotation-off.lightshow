@@ -1,0 +1,6 @@
+lightshow-scenario 2
+id lightshow.rotation-off
+name Rotation on Black
+name-fr Rotation sur noir
+renderer rotation
+background black

@@ -1,0 +1,5 @@
+lightshow-scenario 2
+id lightshow.fixed-color
+name Fixed color
+name-fr Couleur fixe
+renderer fixed-color

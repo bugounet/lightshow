@@ -1,0 +1,6 @@
+lightshow-scenario 2
+id lightshow.wave-off
+name Wave on Black
+name-fr Vague sur noir
+renderer wave
+background black

@@ -1,0 +1,27 @@
+OpenSSL 4.0.3
+=============
+
+Copyright (c) 1998-2026 The OpenSSL Project Authors
+Copyright (c) 1995-1998 Eric A. Young, Tim J. Hudson
+All rights reserved.
+
+OpenSSL is distributed under the Apache License 2.0. See LICENSE.txt in
+this directory. The OpenSSL release identifies the following contributors
+in source files used for Windows builds.
+
+Windows directory handling (crypto/LPdir_win.c, crypto/LPdir_win32.c)
+    Copyright (c) 2004, Richard Levitte <richard@levitte.org>
+    All rights reserved.
+
+X.509 proxy certificate extensions (crypto/x509/v3_pci.c, v3_pcia.c)
+    Copyright (c) 2004 Kungliga Tekniska Högskolan
+    (Royal Institute of Technology, Stockholm, Sweden).
+    All rights reserved.
+
+The above files offer the Apache License 2.0 as a licensing option.
+The x86-64 AES and GHASH assembly routines supplied by OpenSSL credit
+Andy Polyakov (CRYPTOGAMS) and are also available from OpenSSL under
+the Apache License 2.0.
+
+Upstream source and file notices for this release
+https://github.com/openssl/openssl/tree/openssl-4.0.3

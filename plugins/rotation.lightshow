@@ -1,0 +1,6 @@
+lightshow-scenario 2
+id lightshow.rotation
+name Color Palette
+name-fr Palette de couleurs
+renderer rotation
+background palette

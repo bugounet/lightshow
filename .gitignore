@@ -1,0 +1,18 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+/target/
+__pycache__/
+# Lightshow's local desk state, window placement and Spotify settings.
+regie-v*.conf*
+window-v*.json*
+spotify.json*
+*.tmp
+# Keep locally installed certificates, private keys and pairing credentials off Git.
+*.pem
+*.der
+*.cer
+*.crt
+*.key
+*.pfx
+*.p12
+*.dpapi

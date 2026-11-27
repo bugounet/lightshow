@@ -1,0 +1,5 @@
+lightshow-scenario 2
+id lightshow.screen
+name Screen
+name-fr Écran
+renderer screen

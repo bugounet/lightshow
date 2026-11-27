@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.18)
+project(LightshowLinkReference LANGUAGES CXX)
+include("${LINK_SDK_DIR}/AbletonLinkConfig.cmake")
+add_library(link_reference SHARED peer.cpp)
+target_link_libraries(link_reference PRIVATE Ableton::Link)
+target_compile_features(link_reference PRIVATE cxx_std_17)
+target_compile_definitions(link_reference PRIVATE _WIN32_WINNT=0x0A00)

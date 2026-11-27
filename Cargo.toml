@@ -1,0 +1,18 @@
+[package]
+name = "lightshow"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+default-run = "lightshow"
+exclude = [
+    "/graft/", "/target/", "__pycache__/",
+    "regie-v*.conf*", "window-v*.json*", "spotify.json*", "*.tmp",
+    "*.pem", "*.der", "*.cer", "*.crt", "*.key", "*.pfx", "*.p12", "*.dpapi",
+]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+openssl-src = "400.0.2"

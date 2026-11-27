@@ -1,0 +1,6 @@
+lightshow-scenario 2
+id lightshow.rotation-fixed
+name Rotation on Color
+name-fr Rotation sur couleur
+renderer rotation
+background fixed

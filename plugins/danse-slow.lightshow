@@ -1,0 +1,12 @@
+lightshow-scenario 1
+id lightshow.danse-slow
+name Slow Dance
+name-fr Danse slow
+period 32
+axis x
+spread 2
+interpolation linear
+frame 0 @0
+frame 8 @1
+frame 16 @2
+frame 24 @3

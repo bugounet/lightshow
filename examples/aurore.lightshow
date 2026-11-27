@@ -1,0 +1,12 @@
+lightshow-scenario 1
+id exemple.aurore
+name Aurora
+name-fr Aurore
+period 8
+axis x
+spread 2
+interpolation linear
+frame 0 @0
+frame 2 @1
+frame 4 @2
+frame 6 @3

@@ -1,0 +1,6 @@
+lightshow-scenario 2
+id lightshow.wave
+name Wave on Color
+name-fr Vague sur couleur
+renderer wave
+background palette
